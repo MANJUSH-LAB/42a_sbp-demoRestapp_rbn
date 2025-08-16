@@ -1,0 +1,14 @@
+->For Running SpringBoot application we will configure PortNumber in application.properties
+or application.yml
+
+Ex:server.port=9090
+
+->We don't configure port number, it will consider 8080 as default port number
+->To capture the unknon port umber
+
+Right ClickOnProject ->Run As-> Runonfiguration -> Click on Arguments Tab ->
+
+property in VM_Argument->Click on Apply->ClickRun
+-Dserver.port=9091
+-----------------
+
